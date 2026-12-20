@@ -1,1 +1,1 @@
-this is main remote
+this is dev remote
